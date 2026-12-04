@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "deckbuilder",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:\\Users\\mbc\\AppData\\Local\\Temp\\claude\\be70851f76c430fb\\83e5bfeb-7f8c-4451-a10b-48fe84cecc76\\scratchpad\\serve.ps1", "-Root", "C:\\Users\\mbc\\NCAI_DR\\WebDeckbuilder"],
+      "port": 8765
+    }
+  ]
+}
